@@ -26,12 +26,12 @@
 
 - **Frontend:** React 18 + Vite
 - **Native:** Capacitor 6 (iOS + Android)
-- **Backend:** FastAPI + MongoDB ([bloom-api](https://github.com/YOUR_USERNAME/bloom-api))
+- **Backend:** FastAPI + MongoDB ([bloom-api](https://github.com/ACEx07/bloom-api))
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bloom-free.git
+git clone https://github.com/ACEx07/bloom-free.git
 cd bloom-free
 npm install
 npm run dev
@@ -47,7 +47,7 @@ npm run dev
    - **Build Command:** `npm install && npm run build`
    - **Publish Directory:** `dist`
 5. Click "Create Static Site"
-6. Live at `https://bloom-free.onrender.com`
+6. Live at `https://free.bloomremedy.in`
 
 ## Build for iOS
 
@@ -98,4 +98,3 @@ bloom-free/
 ---
 
 © 2026 GM Collective Labs. All rights reserved.
-# bloom-free

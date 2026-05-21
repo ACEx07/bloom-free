@@ -13,7 +13,11 @@
   <link rel="manifest" href="/manifest.json">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body, #root { width: 100%; height: 100%; background: #0c0f0a; overflow: hidden; }
+    html, body { width: 100%; min-height: 100vh; background: #060804; overflow-x: hidden; }
+    #root { width: 100%; min-height: 100vh; display: flex; justify-content: center; }
+    @media (min-width: 481px) {
+      body { background: linear-gradient(135deg, #060804 0%, #0a0d08 50%, #060804 100%); }
+    }
   </style>
 </head>
 <body>
